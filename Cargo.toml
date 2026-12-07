@@ -1,0 +1,13 @@
+[package]
+name = "nambo-ime"
+version = "0.1.0"
+edition = "2021"
+description = "Bộ gõ tiếng Việt phương ngữ Nam Bộ (tương tự Unikey) viết bằng Rust"
+
+[lib]
+name = "nambo_ime"
+path = "src/lib.rs"
+
+[[bin]]
+name = "nambo-ime"
+path = "src/main.rs"
